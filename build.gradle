@@ -1,0 +1,24 @@
+// v57fix: allprojects block با aliyun mirrors (همراه با settings.gradle)
+allprojects {
+    repositories {
+        maven { url 'https://storage.googleapis.com/download.flutter.io' }
+        maven { url 'https://storage.googleapis.com/flutter_infra_release/maven' }
+        maven { url 'https://maven.aliyun.com/repository/public' }
+        maven { url 'https://maven.aliyun.com/repository/google' }
+        maven { url 'https://maven.aliyun.com/repository/gradle-plugin' }
+        maven { url 'https://maven.aliyun.com/repository/central' }
+        maven { url 'https://repo.huaweicloud.com/repository/maven-public/' }
+    }
+}
+
+rootProject.buildDir = "/tmp/my-project/v59-build"
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

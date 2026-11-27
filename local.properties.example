@@ -1,0 +1,4 @@
+# Copy to local.properties only if configuring manually.
+# Use Windows paths with forward slashes, for example:
+# flutter.sdk=C:/src/flutter
+# sdk.dir=C:/Users/YourUser/AppData/Local/Android/Sdk

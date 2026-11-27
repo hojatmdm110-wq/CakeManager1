@@ -1,0 +1,6 @@
+# نمونه تنظیم امضای اختصاصی؛ این فایل را به key.properties کپی کنید.
+# مقادیر واقعی را وارد کنید و فایل key.properties و فایل keystore را منتشر نکنید.
+storePassword=YOUR_STORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=YOUR_KEY_ALIAS
+storeFile=../upload-keystore.jks
